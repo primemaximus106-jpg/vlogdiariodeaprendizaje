@@ -1,0 +1,263 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Vlog Vida Adulta</title>
+
+<style>
+:root{
+--blue:#2a5298;
+--dark:#1e3c72;
+--accent:#ff7e5f;
+--bg:#eef3ff;
+--text:#111;
+}
+
+body.dark{
+--bg:#0f172a;
+--text:#e5e7eb;
+}
+
+body{
+margin:0;
+font-family:'Segoe UI',sans-serif;
+background:var(--bg);
+color:var(--text);
+transition:.4s;
+scroll-behavior:smooth;
+}
+
+header{
+height:100vh;
+display:flex;
+flex-direction:column;
+justify-content:center;
+align-items:center;
+color:white;
+text-align:center;
+background:linear-gradient(120deg,var(--blue),var(--dark));
+}
+
+header h1{font-size:55px}
+
+header button{
+margin-top:20px;
+padding:12px 25px;
+border:none;
+border-radius:25px;
+background:var(--accent);
+color:white;
+cursor:pointer;
+}
+
+nav{
+position:sticky;
+top:0;
+background:rgba(255,255,255,0.9);
+padding:12px;
+text-align:center;
+}
+
+nav a{
+margin:0 12px;
+text-decoration:none;
+color:var(--blue);
+font-weight:bold;
+}
+
+.container{
+max-width:1000px;
+margin:40px auto;
+padding:20px;
+}
+
+.post{
+background:white;
+padding:35px;
+border-radius:20px;
+margin-bottom:50px;
+box-shadow:0 15px 40px rgba(0,0,0,.1);
+opacity:0;
+transform:translateY(60px);
+transition:.8s;
+}
+
+.post.show{
+opacity:1;
+transform:translateY(0);
+}
+
+body.dark .post{
+background:#1e293b;
+color:white;
+}
+
+img{
+width:100%;
+border-radius:15px;
+margin:20px 0;
+}
+
+h2{color:var(--blue)}
+h3{color:var(--accent)}
+p{line-height:1.9}
+
+.toggle{
+position:fixed;
+bottom:20px;
+right:20px;
+background:var(--accent);
+color:white;
+border:none;
+padding:12px;
+border-radius:50%;
+cursor:pointer;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+<h1>Mi Vlog: Vida Adulta</h1>
+<p>Reflexiones profundas, decisiones conscientes y preparación para el futuro</p>
+<button onclick="document.getElementById('contenido').scrollIntoView({behavior:'smooth'})">Explorar</button>
+</header>
+
+<nav>
+<a href="#trabajo">Trabajo</a>
+<a href="#cv">CV</a>
+<a href="#redes">Redes</a>
+<a href="#sat">SAT</a>
+<a href="#finanzas">Finanzas</a>
+<a href="#cierre">Cierre</a>
+</nav>
+
+<div class="container" id="contenido">
+
+<!-- TRABAJO -->
+<div class="post" id="trabajo">
+<h2>Mundo del Trabajo</h2>
+<img src="https://images.unsplash.com/photo-1521737604893-d14cc237f11d">
+
+<h3>¿Qué sé ahora sobre cómo buscar trabajo que antes no sabía?</h3>
+<p>Antes de este curso, tenía una visión muy limitada sobre lo que implicaba buscar trabajo, ya que pensaba que todo se reducía a enviar un currículum y esperar una respuesta. Ahora entiendo que es un proceso mucho más estratégico que requiere preparación, investigación y claridad sobre lo que realmente busco en mi futuro profesional.</p>
+<p>También aprendí que no se trata solo de aplicar a cualquier vacante, sino de analizar si esa oportunidad se alinea con mis objetivos, valores y estilo de vida. Este cambio de mentalidad es importante porque me permite tomar decisiones más conscientes y no solo reaccionar a lo que se presenta.</p>
+
+<h3>¿Cuáles son algunas señales de alerta en las vacantes de trabajo?</h3>
+<p>Existen señales importantes como la falta de claridad en el salario, descripciones vagas o requisitos poco realistas. Estas características pueden indicar problemas dentro de la empresa o condiciones laborales poco favorables.</p>
+<p>Otra señal relevante es cuando el proceso de contratación es demasiado rápido o informal, lo cual puede reflejar falta de organización. Identificar estos aspectos me ayuda a evitar situaciones que podrían afectar mi bienestar en el futuro.</p>
+
+<h3>Reflexión</h3>
+<p>Ahora veo la búsqueda de trabajo como una decisión importante que puede influir directamente en mi calidad de vida y en mi desarrollo personal. Ya no lo percibo como algo que simplemente “tiene que pasar”, sino como un proceso en el que debo analizar, comparar y elegir lo que realmente me conviene. Esto me hace sentir más preparado, pero también más responsable, ya que entiendo que una mala decisión puede afectarme a largo plazo.</p>
+</div>
+
+<!-- CV -->
+<div class="post" id="cv">
+<h2>CV y Entrevistas</h2>
+<img src="https://images.unsplash.com/photo-1519389950473-47ba0277781c">
+
+<h3>¿Qué dice tu CV sobre ti?</h3>
+<p>Mi currículum refleja quién soy como persona, mis habilidades y hacia dónde quiero dirigir mi vida profesional. No es solo un documento, sino una herramienta que comunica mi identidad y mis objetivos.</p>
+<p>Aprendí que debe ser claro, organizado y enfocado en lo más relevante, ya que es la primera impresión que doy antes de una entrevista.</p>
+
+<h3>Escribe 3 consejos claves para tener una entrevista exitosa</h3>
+<p>Investigar la empresa antes de la entrevista demuestra interés y preparación. Hablar con ejemplos concretos permite respaldar mis habilidades y generar confianza. Mantener una actitud segura y positiva es clave para transmitir una buena imagen.</p>
+
+<h3>¿Cómo hablarías de tus fortalezas y debilidades en una entrevista?</h3>
+<p>Las fortalezas deben explicarse con ejemplos reales que demuestren su aplicación. En cuanto a las debilidades, es importante presentarlas como áreas de mejora, explicando cómo estoy trabajando en ellas.</p>
+
+<h3>Reflexión</h3>
+<p>Hablar en positivo de las debilidades demuestra madurez y autoconocimiento, ya que implica reconocer en qué aspectos puedo mejorar sin verlo como algo negativo. Esto cambia completamente la forma en que me presento, porque en lugar de ocultar mis áreas de oportunidad, las convierto en evidencia de crecimiento personal. Además, transmite una imagen más honesta y profesional.</p>
+</div>
+
+<!-- REDES -->
+<div class="post" id="redes">
+<h2>Redes Sociales y Networking</h2>
+<img src="https://images.unsplash.com/photo-1492724441997-5dc865305da7">
+
+<h3>¿Cómo impacta tu huella digital en tu imagen profesional?</h3>
+<p>Mi huella digital incluye todo lo que comparto en internet, y tiene un impacto directo en cómo me perciben los demás. Hoy en día, muchas empresas revisan redes sociales antes de contratar, lo que hace que mi presencia en línea sea relevante.</p>
+<p>Esto me hizo entender que debo ser más consciente con lo que publico, ya que puede influir en oportunidades futuras.</p>
+
+<h3>Reflexión</h3>
+<p>Las redes sociales pueden ser una herramienta muy poderosa si se utilizan de manera consciente. Ahora entiendo que no solo reflejan quién soy en el presente, sino que también pueden influir en oportunidades futuras. Por eso, quiero ser más cuidadoso con lo que publico, asegurándome de proyectar una imagen que esté alineada con mis valores, metas y la persona que quiero llegar a ser.</p>
+</div>
+
+<!-- SAT -->
+<div class="post" id="sat">
+<h2>SAT e Impuestos</h2>
+<img src="https://images.unsplash.com/photo-1554224155-6726b3ff858f">
+
+<h3>¿Por qué crees que entender cómo funciona el SAT es importante para tu vida adulta?</h3>
+<p>Entender el SAT es importante porque forma parte de las responsabilidades de la vida adulta. No solo implica pagar impuestos, sino comprender cómo funciona el sistema y cómo afecta mis decisiones financieras.</p>
+<p>Este conocimiento me permite evitar problemas legales y manejar mejor mis ingresos en el futuro.</p>
+
+<h3>¿Qué crees que podría pasar si una persona ignora completamente sus obligaciones fiscales?</h3>
+<p>Ignorar estas obligaciones puede generar multas, deudas acumuladas y problemas legales. Con el tiempo, estas consecuencias pueden afectar la estabilidad económica y generar estrés innecesario.</p>
+
+<h3>¿Crees que pagar impuestos es una responsabilidad, una obligación o una carga? ¿Por qué?</h3>
+<p>Es una obligación porque está establecida por la ley, pero también es una responsabilidad como ciudadano. Aunque en algunos casos puede sentirse como una carga, entender su propósito ayuda a cambiar la perspectiva.</p>
+
+<h3>Reflexión</h3>
+<p>Saber que tendré que enfrentar este tipo de responsabilidades en el futuro me genera cierta preocupación, ya que implica aprender cosas nuevas y salir de mi zona de confort. Sin embargo, también lo veo como una oportunidad para prepararme desde ahora y evitar errores más adelante. Este conocimiento me da una ventaja, ya que me permite enfrentar la vida adulta con mayor seguridad y responsabilidad.</p>
+</div>
+
+<!-- FINANZAS -->
+<div class="post" id="finanzas">
+<h2>Finanzas Personales</h2>
+<img src="https://images.unsplash.com/photo-1565514158740-064f34bd6cfd">
+
+<h3>¿Qué creencias o estereotipos sobre el dinero tenías antes?</h3>
+<p>Antes pensaba que ahorrar era algo que solo se hacía cuando sobraba dinero y que invertir era exclusivo para personas con muchos recursos. Estas ideas limitaban mi forma de ver el dinero.</p>
+
+<h3>¿Cuál de esas ideas cambió y por qué?</h3>
+<p>Ahora entiendo que el ahorro debe ser una prioridad y que cualquier persona puede mejorar su situación financiera con disciplina.</p>
+
+<h3>¿Cómo cambió tu forma de ver el dinero al aprender sobre presupuesto?</h3>
+<p>El presupuesto me permitió ver el dinero como algo que puedo organizar y controlar, lo que me ayuda a tomar decisiones más conscientes.</p>
+
+<h3>¿Qué aprendiste sobre el ahorro?</h3>
+<p>Aprendí que el ahorro es un hábito que puede comenzar con pequeñas cantidades, pero que tiene un gran impacto a largo plazo.</p>
+
+<h3>Reflexión</h3>
+<p>Mi mayor aprendizaje fue entender que el dinero no depende únicamente de cuánto tengo, sino de cómo lo administro. Antes veía el dinero como algo que simplemente se gastaba, pero ahora entiendo que cada decisión financiera tiene un impacto. Esto cambió completamente mi mentalidad, ya que ahora busco ser más consciente, planear mejor y tomar decisiones que me beneficien a largo plazo.</p>
+</div>
+
+<!-- CIERRE -->
+<div class="post" id="cierre">
+<h2>Cierre Final</h2>
+<img src="https://images.unsplash.com/photo-1506784983877-45594efa4cbe">
+
+<p>Al terminar este curso, me llevo una perspectiva completamente diferente sobre lo que significa la vida adulta. Antes veía muchos de estos temas como algo lejano o poco relevante para mi realidad, pero ahora entiendo que forman parte de decisiones importantes que impactarán directamente mi futuro.</p>
+
+<p>Uno de los aspectos que más me hizo reflexionar fue darme cuenta de que muchas decisiones pequeñas pueden tener consecuencias grandes a largo plazo. Esto me hizo ser más consciente de mis acciones.</p>
+
+<p>También comprendí que la vida adulta no se trata únicamente de cumplir obligaciones, sino de desarrollar habilidades que me permitan tomar el control de mi vida.</p>
+
+<p>Aunque todavía existe incertidumbre, ahora me siento más preparado, consciente y responsable para enfrentar lo que viene.</p>
+
+<p>En conclusión, este curso me dejó herramientas y una nueva forma de ver mi futuro, donde yo soy responsable de mis decisiones y del camino que quiero construir.</p>
+
+</div>
+
+</div>
+
+<button class="toggle" onclick="document.body.classList.toggle('dark')">🌙</button>
+
+<script>
+const posts = document.querySelectorAll('.post');
+
+window.addEventListener('scroll', () => {
+posts.forEach(post => {
+const top = post.getBoundingClientRect().top;
+if(top < window.innerHeight - 100){
+post.classList.add('show');
+}
+});
+});
+</script>
+
+</body>
+</html>
